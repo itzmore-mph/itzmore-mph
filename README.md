@@ -2,13 +2,14 @@
 
 **Football data scientist based in Vienna.** I know football data from the camera to the decision: how it is captured in the stadium, how to model it, and how to turn it into insights that coaches, recruitment teams and sporting directors can act on.
 
-[![Website](https://img.shields.io/badge/Website-itzmore.dev-0D1117?style=flat&logo=googlechrome&logoColor=white)](https://itzmore.dev)
+[![Portfolio](https://img.shields.io/badge/Website-itzmore.dev-0D1117?style=flat&logo=googlechrome&logoColor=white)](https://itzmore.dev)
+[![OpticalPitch](https://img.shields.io/badge/OpticalPitch-opticalpitch.com-39FF14?style=flat&labelColor=0D1117)](https://opticalpitch.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Moritz%20Philipp%20Haaf-0A66C2?style=flat)](https://www.linkedin.com/in/moritz-philipp-haaf/)
 [![Email](https://img.shields.io/badge/Email-itzmore.dev%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:itzmore.dev@gmail.com)
 
 ### 🔭 Currently
 
-- Building **OpticalPitch**: spatial and tactical insights from broadcast footage, without dedicated tracking data
+- Building **[OpticalPitch](https://opticalpitch.com)**: set-piece intelligence from club camera footage, without dedicated tracking data
 - Football data project with **FK Austria Wien**
 - Senior Digital Data & Dashboard Manager at **Publicis Media Austria**
 
