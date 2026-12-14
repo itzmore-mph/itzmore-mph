@@ -11,7 +11,7 @@
 
 - Building **[OpticalPitch](https://opticalpitch.com)**: set-piece intelligence from club camera footage, without dedicated tracking data
 - Football data project with **FK Austria Wien**
-- Senior Digital Data & Dashboard Manager at **Publicis Media Austria**
+- Senior Data Analyst at **Publicis Media Austria**
 
 ### 🏆 Highlights
 
