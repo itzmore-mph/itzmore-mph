@@ -17,7 +17,7 @@
 
 - **AWS World Sports Innovation Cup 2026 finalist** (DFL Challenge): player awareness and pressing metrics from 700M+ TRACAB 3D skeleton data points
 - **SkillCorner X PySport Analytics Cup 2.0**: blind-side pressing from broadcast body pose ([blindside](https://github.com/itzmore-mph/blindside))
-- **Hawk-Eye**: VAR technology operations and IFAB-approved replay operator. Data quality starts long before an analyst sees it
+- **Hawk-Eye**: ran VAR technology on-site in stadiums and worked as an IFAB-approved replay operator. Data quality starts long before an analyst sees it
 - **Al-Ula FC** scouting data pipeline (team project)
 - **MSc AI Applied to Sports**, Sports Data Campus / UCAM, final grade 10/10
 
